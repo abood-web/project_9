@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 185" font-family="Roboto, Arial, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#1aa3ee"/>
+      <stop offset="1" stop-color="#00538c"/>
+    </radialGradient>
+  </defs>
+  <rect width="330" height="185" fill="url(#bg)"/>
+  <g stroke="#fff" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="3 3">
+    <path d="M165 92 L165 32 M165 92 L72 46 M165 92 L258 46 M165 92 L56 96 M165 92 L274 96 M165 92 L92 146 M165 92 L238 146"/>
+  </g>
+  <path d="M133 112 a22 22 0 0 1 2-44 a32 32 0 0 1 61-4 a24 24 0 0 1 3 48 z" fill="#fff"/>
+  <g fill="#00538c" font-size="13" font-weight="700" text-anchor="middle">
+    <text x="167" y="87">CLOUD</text>
+    <text x="167" y="102">SERVICES</text>
+  </g>
+  <g fill="#fff">
+    <circle cx="165" cy="32" r="4"/><circle cx="72" cy="46" r="4"/><circle cx="258" cy="46" r="4"/>
+    <circle cx="56" cy="96" r="4"/><circle cx="274" cy="96" r="4"/><circle cx="92" cy="146" r="4"/><circle cx="238" cy="146" r="4"/>
+  </g>
+  <g fill="#fff" font-size="10" font-weight="500" text-anchor="middle">
+    <text x="165" y="22">COMMERCE</text>
+    <text x="68" y="36">DATABASE</text>
+    <text x="262" y="36">NETWORK</text>
+    <text x="48" y="114">MOBILE</text>
+    <text x="282" y="114">SERVER</text>
+    <text x="92" y="164">WEBSITE</text>
+    <text x="238" y="164">BLOGS</text>
+  </g>
+</svg>
